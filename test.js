@@ -1,0 +1,1 @@
+const assert=require('node:assert/strict');const {condition,advice}=require('./app');assert.equal(condition(0),'Clear sky');assert.equal(condition(95),'Thunderstorms');assert.match(advice(36,70,45),/High temperature.*Rain likely.*Strong wind/);assert.match(advice(25,10,5),/No selected/);console.log('4 checks passed');
